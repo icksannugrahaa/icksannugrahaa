@@ -47,6 +47,8 @@ An AI ecosystem that includes:
 
 ## 🎮 For Fun
 
+<div align="center">
+
 <picture>
   <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/icksannugrahaa/icksannugrahaa/output/pacman-contribution-graph-dark.svg">
   <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/icksannugrahaa/icksannugrahaa/output/pacman-contribution-graph.svg">
@@ -54,3 +56,5 @@ An AI ecosystem that includes:
 </picture>
 
 <img src="https://capsule-render.vercel.app/api?type=waving&color=0:7B2FBE,50:00D9FF,100:0D0D0D&height=150&section=footer&text=&fontSize=0" />
+
+</div>
