@@ -43,6 +43,10 @@ An AI ecosystem that includes:
 
 </div>
 
+---
+
+## 🎮 For Fun
+
 <picture>
   <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/bangbokirs/bangbokirs/output/pacman-contribution-graph-dark.svg">
   <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/bangbokirs/bangbokirs/output/pacman-contribution-graph.svg">
